@@ -6,7 +6,7 @@ describe('Funcion fibonacci', () => {
         expect(fibonacci(12)).toBe(144)
     });
     it('fibonacci es capaz de llegar a 610 en su secuencia', () => {
-        expect(fibonacci(15)).toBe(610)
+        expect(fibonacci(15)).toBe(61)
     });
     it('fibonacci es capaz de llegar a 1597 en su secuencia', () => {
         expect(fibonacci(17)).toBe(1597)
